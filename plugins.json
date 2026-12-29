@@ -3,7 +3,7 @@
   "name": "awesome-ai-plugins",
   "version": "1.0.0",
   "last_updated": "2026-12-29",
-  "total": 2761,
+  "total": 2767,
   "platforms": [
     "codex",
     "grok",
@@ -10982,6 +10982,21 @@
       ]
     },
     {
+      "name": "dopedesign",
+      "url": "https://github.com/cheesesocrates/dopedesign",
+      "owner": "cheesesocrates",
+      "repo": "dopedesign",
+      "description": "Agent skill that designs and builds a website from a one-line brief, with separate notes for 17 kinds of site and a check of the result on phone and desktop",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/cheesesocrates/dopedesign#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
       "name": "DRFT",
       "url": "https://github.com/myekini/drft-skill",
       "owner": "myekini",
@@ -18513,6 +18528,21 @@
       "commercial_candidate": false
     },
     {
+      "name": "HookGuard",
+      "url": "https://github.com/NGrey9/hookguard",
+      "owner": "NGrey9",
+      "repo": "hookguard",
+      "description": "MCP server: Local-first, zero-dependency webhook signature verifier across 7 providers, O(n) static handler security auditor with SARIF 2.1.0 output, and loopback replay chaos runner",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/NGrey9/hookguard#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
       "name": "humanizer-ru",
       "url": "https://github.com/Vladimir-Human/humanizer-ru",
       "owner": "Vladimir-Human",
@@ -21150,6 +21180,21 @@
       "commercial_candidate": false
     },
     {
+      "name": "PinFence",
+      "url": "https://github.com/NGrey9/pinfence",
+      "owner": "NGrey9",
+      "repo": "pinfence",
+      "description": "MCP server: Local-first, zero-dependency MCP tool-poisoning scanner, stealth Unicode Tag-Block/BiDi decoder, SARIF 2.1.0 exporter, and cryptographic SHA-256 mcp.lock.json rug-pull verifier",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/NGrey9/pinfence#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
       "name": "Pixel",
       "url": "https://github.com/Pixel-CLI/pixel",
       "owner": "Pixel-CLI",
@@ -21652,6 +21697,21 @@
       "source": "awesome-ai-plugins",
       "installation_url": "https://github.com/rishibanota/remembrandt#readme",
       "commercial_candidate": false
+    },
+    {
+      "name": "ReMynd",
+      "url": "https://github.com/move37-com/remynd-mcp",
+      "owner": "move37-com",
+      "repo": "remynd-mcp",
+      "description": "MCP server: lets Claude, Codex, and any MCP client search the focused windows and local audio transcriptions ReMynd captures on your Mac, stored on your computer by default",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/move37-com/remynd-mcp#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "mcp"
+      ]
     },
     {
       "name": "Repo Audit",
@@ -23960,6 +24020,21 @@
       "source": "awesome-ai-plugins",
       "commercial_candidate": false,
       "install_url": "https://raw.githubusercontent.com/achubnet/agentalarm-plugins/HEAD/claude-code/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
+    },
+    {
+      "name": "AgentAwake",
+      "url": "https://github.com/SyncEdge/agentawake-releases",
+      "owner": "SyncEdge",
+      "repo": "agentawake-releases",
+      "description": "Claude Code plugin whose session-start hook recommends running background jobs under `caffeinate -i` to prevent idle sleep on macOS; closing the lid is subject to macOS power settings. Requires the separately installed AgentAwake app (paid, 14-day free trial)",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "commercial_candidate": false,
+      "install_url": "https://raw.githubusercontent.com/SyncEdge/agentawake-releases/HEAD/claude-code/agentawake/.claude-plugin/plugin.json",
       "platform": "claude-code",
       "ecosystems": [
         "claude-code"
@@ -33528,6 +33603,21 @@
       "source": "awesome-ai-plugins",
       "installation_url": "https://github.com/getrodinia/rodinia-gemini-extension#readme",
       "commercial_candidate": true
+    },
+    {
+      "name": "RowFence",
+      "url": "https://github.com/NGrey9/rowfence",
+      "owner": "NGrey9",
+      "repo": "rowfence",
+      "description": "MCP server: Local-first, zero-dependency PostgreSQL and Supabase RLS policy auditor, multi-tenant access matrix simulator, zero-downtime migration gate, and pgTAP test generator",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/NGrey9/rowfence#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "mcp"
+      ]
     },
     {
       "name": "ru-text",
